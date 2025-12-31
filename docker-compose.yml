@@ -1,0 +1,7 @@
+services:
+  travelokav2.api:
+    image: ${DOCKER_REGISTRY-}travelokav2api
+    build:
+      context: .
+      dockerfile: src/TravelokaV2.API/Dockerfile
+
